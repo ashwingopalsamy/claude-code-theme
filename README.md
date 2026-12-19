@@ -58,4 +58,4 @@ every flavor ships a **(No Bold)** twin.
 }
 ```
 
-<sub>not affiliated with Anthropic · [MIT](./LICENSE) · [changelog](./CHANGELOG.md) · [contributing](./CONTRIBUTING.md)</sub>
+<sub>made by [ashwin gopalsamy](https://ashwingopalsamy.in) · not affiliated with Anthropic · [MIT](./LICENSE) · [changelog](./CHANGELOG.md) · [contributing](./CONTRIBUTING.md)</sub>
